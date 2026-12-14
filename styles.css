@@ -137,6 +137,7 @@ a:focus-visible, button:focus-visible { outline: 2px dashed var(--pink); outline
 @keyframes ribbon { to { transform: translateX(-50%); } }
 
 /* ---------------- Ilustraciones (portadas) ---------------- */
+.cover text, .hero__art text { font-family: "Caveat", cursive; font-weight: 600; }
 .cover {
   display: block; width: 100%; height: auto;
   background: var(--paper-2); border: 2px solid var(--line);
