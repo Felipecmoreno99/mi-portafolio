@@ -137,7 +137,7 @@ a:focus-visible, button:focus-visible { outline: 2px dashed var(--pink); outline
 @keyframes ribbon { to { transform: translateX(-50%); } }
 
 /* ---------------- Ilustraciones (portadas) ---------------- */
-.cover text, .hero__art text { font-family: "Caveat", cursive; font-weight: 600; }
+.cover text, .hero__art text, .about__art text { font-family: "Caveat", cursive; font-weight: 600; }
 .cover {
   display: block; width: 100%; height: auto;
   background: var(--paper-2); border: 2px solid var(--line);
@@ -148,8 +148,8 @@ a:focus-visible, button:focus-visible { outline: 2px dashed var(--pink); outline
 .about__grid {
   display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: center;
 }
-.about__photo {
-  width: 320px; height: 420px; object-fit: cover;
+.about__art {
+  display: block; width: 320px; height: auto;
   border: 2px solid var(--line); background: var(--paper-2);
   transform: rotate(-1.5deg);
 }
@@ -272,7 +272,7 @@ a:focus-visible, button:focus-visible { outline: 2px dashed var(--pink); outline
 /* ---------------- Responsive ---------------- */
 @media (max-width: 900px) {
   .about__grid { grid-template-columns: 1fr; gap: 32px; }
-  .about__photo { width: 100%; max-width: 360px; height: auto; aspect-ratio: 320 / 420; }
+  .about__art { width: 100%; max-width: 360px; }
   .cases__grid, .posts__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .recs__grid { grid-template-columns: 1fr; }
   .rec-card { transform: none !important; }
